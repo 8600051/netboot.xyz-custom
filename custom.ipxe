@@ -12,9 +12,6 @@ set pmagic-path ${keybase-ipxe}/pmagic
 set grml-path   ${keybase-ipxe}/grml
 set czilla-path ${keybase-ipxe}/clonezilla
 
-cpair --foreground 2 --background 0 0
-console --left 40 --right 40 --top 80 --bottom 80 --depth 24 \
-  --picture ${keybase-ipxe}/background.png --keep
 
 dhcp && echo DHCP network interface configuration succeeded!
 echo Connection summary:
